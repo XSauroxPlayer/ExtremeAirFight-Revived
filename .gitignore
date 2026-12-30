@@ -1,0 +1,10 @@
+# the original game, its extracted data and the decompilation: never in the repository
+/iso/
+/extracted/
+/decomp/
+/ghidra_project/
+/game/
+/dist/
+/scratch/
+/wrapper/build/
+__pycache__/
